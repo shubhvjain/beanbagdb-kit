@@ -1,0 +1,42 @@
+{
+  "name": "@beanbagdb-kit/core",
+  "version": "0.9.0",
+  "description": "A JS library to introduce a schema layer to a No-SQL local database",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "mocha",
+    "docgen": "npx jsdoc -c jsdoc.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shubhvjain/beanbagdb-kit.git",
+    "directory": "packages/core"
+  },
+  "keywords": [
+    "couchdb",
+    "pouchdb",
+    "local",
+    "database",
+    "schema"
+  ],
+  "author": "svj",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shubhvjain/beanbagdb-kit/issues"
+  },
+  "homepage": "https://github.com/shubhvjain/beanbagdb-kit/tree/main/packages/core#readme",
+  "devDependencies": {
+    "chai": "^5.1.1",
+    "chai-as-promised": "^8.0.0",
+    "mocha": "^12.0.3"
+  },
+  "mocha": {
+    "spec": "test/**/*.test.js"
+  }
+}
